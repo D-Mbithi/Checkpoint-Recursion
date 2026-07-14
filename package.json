@@ -1,0 +1,19 @@
+{
+  "name": "checkpoint-recursion",
+  "version": "1.0.0",
+  "description": "Low level design : Introduction to Low-Level Design, recursion, and functions in JavaScript. This project is a checkpoint for understanding recursion and functions in JavaScript.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "keywords": [
+    "Javascript",
+    "functions",
+    "recursion",
+    "checkpoint"
+  ],
+  "author": "dennis mbithi",
+  "license": "ISC",
+  "type": "commonjs"
+}
